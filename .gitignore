@@ -1,0 +1,23 @@
+# Build outputs
+/trunk/romfs/
+/trunk/stage/
+/trunk/images/
+/trunk/.config
+/trunk/config.arch
+/trunk/build.log
+/toolchain-mipsel/toolchain-4.4.x/
+/toolchain-mipsel/*.tar.*
+/toolchain-mipsel/.build/
+/toolchain-mipsel/src/
+/toolchain-mipsel/build.log
+*.o
+*.ko
+*.a
+*.lo
+*.la
+*.cmd
+*.dep
+*.deps
+config_done
+.DS_Store
+Thumbs.db
